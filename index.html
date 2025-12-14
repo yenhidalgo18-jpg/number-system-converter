@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number System Converter</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="root">
+        <h1 class="title">Number System Converter</h1>
+        <section>
+            <div class="option">
+                <!-- Convert From -->
+                <span>
+                    <label>Convert from:</label>
+                    <select id="typeFrom">
+                        <option value="10">Decimal</option>
+                        <option value="2">Binary</option>
+                        <option value="8">Octal</option>
+                        <option value="16">Hexadecimal</option>
+                    </select>
+                </span>
+
+                <br><br>
+
+                <!-- Convert To -->
+                <span>
+                    <label>Convert to:</label>
+                    <select id="typeTo">
+                        <option value="10">Decimal</option>
+                        <option value="2">Binary</option>
+                        <option value="8">Octal</option>
+                        <option value="16">Hexadecimal</option>
+                    </select>
+                </span>
+
+                <br><br>
+
+                <!-- Input -->
+                <span>
+                    <label id="inputType">Enter {Decimal}:</label>
+                    <input type="text" value="0" id="input">
+                </span>
+
+                <!-- Result -->
+                <span>
+                    <label id="resulType">Result {Octal}:</label>
+                    <input type="text" value="0" id="res" readonly>
+                </span>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

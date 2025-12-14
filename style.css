@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Center card with gradient and shadow */
+.root {
+    max-width: 500px;
+    width: 90%;
+    background: linear-gradient(145deg, #ffecd2, #fcb69f);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.root:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Title */
+.title {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Options layout */
+.option {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Each row */
+.option span {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Labels */
+.option label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #4a4a4a;
+}
+
+/* Inputs and selects */
+input, select {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #ff7e5f;
+    border-radius: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #fff7f0;
+    color: #333;
+}
+
+input:focus, select:focus {
+    border-color: #ffb347;
+    box-shadow: 0 0 8px rgba(255, 126, 95, 0.5);
+}
+
+/* Result input styling */
+input[readonly] {
+    background-color: #ffe0b2;
+    font-weight: bold;
+    cursor: default;
+    border-color: #ffb347;
+}
+
+/* Section spacing */
+section {
+    margin-top: 10px;
+}
+
+@media (max-width: 520px) {
+    .option span {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    input, select {
+        width: 100%;
+    }
+}
